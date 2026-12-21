@@ -108,10 +108,6 @@ problem I ran into myself, usually for a Nigerian or UK market that bigger playe
   <img alt="Metrics dashboard: activity, community, repositories, languages and contribution calendar" src="./metrics.svg" />
 </p>
 
-<p align="center">
-  <img alt="Coding habits and achievements" src="./metrics.habits.svg" />
-</p>
-
 ---
 
 <p align="center">
