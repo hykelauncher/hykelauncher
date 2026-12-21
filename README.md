@@ -108,7 +108,7 @@ problem I ran into myself, usually for a Nigerian or UK market that bigger playe
 
 <!-- Regenerated nightly by .github/workflows/profile-assets.yml -->
 <p align="center">
-  <img alt="Metrics dashboard: activity, community, repositories, languages and contribution calendar" src="./metrics.svg" />
+  <img alt="Metrics dashboard: activity, community, repositories and languages" src="./metrics.svg" />
 </p>
 
 ---
