@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://hykelauncherhub.com"><img alt="Website" src="https://img.shields.io/badge/Website-hykelauncherhub.com-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/hykelauncher"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-hykelauncher-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:hykelauncher@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-hykelauncher-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/hykelauncher?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/hykelauncher?style=for-the-badge&logo=github&color=7AA2F7&labelColor=1A1B27" /></a>
@@ -114,5 +115,5 @@ problem I ran into myself, usually for a Nigerian or UK market that bigger playe
 
 <p align="center">
   <i>🔋 I can fix your inverter and write your mobile app the same day.</i><br>
-  <sub>Open to freelance and collaboration — reach me on <a href="https://www.linkedin.com/in/hykelauncher">LinkedIn</a> or by email.</sub>
+  <sub>Open to freelance and collaboration — reach me through <a href="https://hykelauncherhub.com">hykelauncherhub.com</a>, on <a href="https://www.linkedin.com/in/hykelauncher">LinkedIn</a> or by email.</sub>
 </p>
