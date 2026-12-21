@@ -11,6 +11,7 @@
   <a href="https://hykelauncherhub.com"><img alt="Website" src="https://img.shields.io/badge/Website-hykelauncherhub.com-C9A227?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A2A21" /></a>
   <a href="https://www.linkedin.com/in/hykelauncher"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-hykelauncher-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:hykelauncher@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-hykelauncher-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://buymeacoffee.com/hykelauncher"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy_Me_a_Coffee-hykelauncher-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
 </p>
 
 ---
