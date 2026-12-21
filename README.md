@@ -28,7 +28,7 @@ problem I ran into myself, usually for a Nigerian or UK market that bigger playe
 - 💻 **Full-stack** — Next.js, TypeScript, PHP/Laravel, Firebase, Supabase, MySQL
 - 📱 **Android** — Kotlin, CameraX, Android SDK
 - ⛓️ **On-chain** — Solidity, testnet tooling, cross-chain experiments
-- 🔭 **Currently** — building **Omo Adugbo**, a 3D street game set in Lagos, and polishing **HykeCal**, my self-hosted booking tool
+- 🔭 **Currently** — building **[Omo Adugbo](https://omo-adugbo.omo-adugbo.workers.dev/)**, a 3D street game set in Lagos, and polishing **HykeCal**, my self-hosted booking tool
 - 📫 `hykelauncher@gmail.com`
 
 ---
@@ -38,7 +38,7 @@ problem I ran into myself, usually for a Nigerian or UK market that bigger playe
 | Project | What it is | Stack | Live | Code |
 |---|---|---|---|---|
 | **HykeCal** | Self-hosted booking pages and a plain HTTP API, my own replacement for Calendly. Ships with a typed npm client | Next.js, Neon Postgres, Drizzle | [↗](https://hykecal.vercel.app) | [app](https://github.com/hykelauncher/hykecal) · [client](https://github.com/hykelauncher/hykecal-client) |
-| **Omo Adugbo** | 3D browser game set on a real Lagos street (Ojuelegba, from OpenStreetMap data): hustle for 30 days and become Area Chairman | Three.js, Rapier, Vite | — | private |
+| **Omo Adugbo** | 3D browser game set on a real Lagos street (Ojuelegba, from OpenStreetMap data): hustle for 30 days and become Area Chairman | Three.js, Rapier, Vite | [↗](https://omo-adugbo.omo-adugbo.workers.dev/) | private |
 | **Hyke Web Creator** | Wix-style website builder and hosting: templates, drag-and-drop editor, publish to a subdomain | Next.js 16, Turbopack | [↗](https://hykewebcreator.vercel.app) | private |
 | **LoveLink UK** | Dating app for UK singles 22–40: availability-first matching, AI icebreakers | Next.js 15, Supabase, Stripe | [↗](https://lovelink.uk) | private |
 | **HykeMail** | Rental mail platform: pay by card or crypto to own a mailbox on a custom domain for a fixed term | TypeScript, Stalwart, Stripe | [↗](https://hykemail.vercel.app) | [repo](https://github.com/hykelauncher/mailrent) |
