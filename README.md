@@ -10,7 +10,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/hykelauncher"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-hykelauncher-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:hykelauncher@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-hykelauncher-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://wa.me/2349132628195"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
   <a href="https://github.com/hykelauncher?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/hykelauncher?style=for-the-badge&logo=github&color=7AA2F7&labelColor=1A1B27" /></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=hykelauncher&style=for-the-badge&color=7AA2F7&label=VISITORS" />
 </p>
@@ -28,22 +27,25 @@ problem I ran into myself, usually for a Nigerian or UK market that bigger playe
 - 💻 **Full-stack** — Next.js, TypeScript, PHP/Laravel, Firebase, Supabase, MySQL
 - 📱 **Android** — Kotlin, CameraX, Android SDK
 - ⛓️ **On-chain** — Solidity, testnet tooling, cross-chain experiments
-- 📫 `hykelauncher@gmail.com` · `ikechukwudamilola6@gmail.com`
+- 🔭 **Currently** — building **Omo Adugbo**, a 3D street game set in Lagos, and polishing **HykeCal**, my self-hosted booking tool
+- 📫 `hykelauncher@gmail.com`
 
 ---
 
 ### What I'm building
 
-| Project | What it is | Stack | Live |
-|---|---|---|---|
-| **[Hyke Web Creator](https://github.com/hykelauncher/hykewebcreator)** | Wix-style website builder & hosting — templates, drag-and-drop editor, publish to a subdomain | Next.js 16, Turbopack | [↗](https://hykewebcreator.vercel.app) |
-| **[LoveLink UK](https://github.com/hykelauncher/LoveLinkUk)** | Dating app for UK singles 22–40 — availability-first matching, AI icebreakers | Next.js 15, Supabase, Stripe | [↗](https://lovelink.uk) |
-| **[VisitPay](https://github.com/hykelauncher/visitpay)** | Earning platform with streak journeys, live payout proof, admin command center | Next.js, MySQL | [↗](https://visitpay.vercel.app) |
-| **[CryptoForge](https://github.com/hykelauncher/cryptoforge)** | Encryption, hashing & encoding toolkit — fully client-side, nothing leaves the browser | TypeScript, WebCrypto | [↗](https://cryptoforge-lac.vercel.app) |
-| **[Learnix](https://github.com/hykelauncher/Learnix)** | Offline-capable LMS for WAEC / JAMB / BECE students, teachers and parents | TypeScript | — |
-| **[Loop](https://github.com/hykelauncher/loop)** | Android background video recorder with dashcam-style rolling buffer | Kotlin, CameraX | — |
-| **[SureRent](https://github.com/hykelauncher/surerent)** | Proptech connecting tenants directly to verified landlords — no predatory agent fees | Laravel, Blade | — |
-| **[MailRent](https://github.com/hykelauncher/mailrent)** | Self-hosted rental mail platform, paid by card or crypto | TypeScript, Stalwart | — |
+| Project | What it is | Stack | Live | Code |
+|---|---|---|---|---|
+| **HykeCal** | Self-hosted booking pages and a plain HTTP API, my own replacement for Calendly. Ships with a typed npm client | Next.js, Neon Postgres, Drizzle | [↗](https://hykecal.vercel.app) | [app](https://github.com/hykelauncher/hykecal) · [client](https://github.com/hykelauncher/hykecal-client) |
+| **Omo Adugbo** | 3D browser game set on a real Lagos street (Ojuelegba, from OpenStreetMap data): hustle for 30 days and become Area Chairman | Three.js, Rapier, Vite | — | private |
+| **Hyke Web Creator** | Wix-style website builder and hosting: templates, drag-and-drop editor, publish to a subdomain | Next.js 16, Turbopack | [↗](https://hykewebcreator.vercel.app) | private |
+| **LoveLink UK** | Dating app for UK singles 22–40: availability-first matching, AI icebreakers | Next.js 15, Supabase, Stripe | [↗](https://lovelink.uk) | private |
+| **HykeMail** | Rental mail platform: pay by card or crypto to own a mailbox on a custom domain for a fixed term | TypeScript, Stalwart, Stripe | [↗](https://hykemail.vercel.app) | [repo](https://github.com/hykelauncher/mailrent) |
+| **VisitPay** | Earning platform with streak journeys, live payout proof and an admin command center | Next.js, MySQL | [↗](https://visitpay.vercel.app) | private |
+| **CryptoForge** | Encryption, hashing and encoding toolkit, fully client-side so nothing leaves the browser | TypeScript, WebCrypto | [↗](https://cryptoforge-lac.vercel.app) | [repo](https://github.com/hykelauncher/cryptoforge) |
+| **Learnix** | Offline-capable LMS for WAEC / JAMB / BECE students, teachers and parents | TypeScript | — | private |
+| **Loop** | Android background video recorder with a dashcam-style rolling buffer | Kotlin, CameraX | — | [repo](https://github.com/hykelauncher/loop) |
+| **SureRent** | Proptech connecting tenants directly to verified landlords, with no predatory agent fees | Laravel, Blade | — | private |
 
 ---
 
@@ -87,7 +89,7 @@ problem I ran into myself, usually for a Nigerian or UK market that bigger playe
   <img height="175" alt="Top languages" src="https://hyke-stats.vercel.app/api/top-langs?username=hykelauncher&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
 </p>
 
-<!-- Regenerated nightly by .github/workflows/activity-graph.yml -->
+<!-- Regenerated nightly by .github/workflows/profile-assets.yml -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./activity/activity-dark.svg" />
@@ -96,14 +98,14 @@ problem I ran into myself, usually for a Nigerian or UK market that bigger playe
   </picture>
 </p>
 
-<!-- Regenerated nightly by .github/workflows/3d-contrib.yml -->
+<!-- Regenerated nightly by .github/workflows/profile-assets.yml -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view-snake.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
   <img alt="3D contribution graph with a snake eating the towers" src="./profile-3d-contrib/profile-night-view-snake.svg" />
 </picture>
 
-<!-- Regenerated nightly by .github/workflows/metrics.yml -->
+<!-- Regenerated nightly by .github/workflows/profile-assets.yml -->
 <p align="center">
   <img alt="Metrics dashboard: activity, community, repositories, languages and contribution calendar" src="./metrics.svg" />
 </p>
